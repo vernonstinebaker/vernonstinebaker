@@ -24,6 +24,8 @@ I was a:
 - Scrum Alliance Certified Team Coach (CTC)
 - Scrum Alliance Certified Enterprise Coach (CEC)
 - Scrum Alliance Certified Scrum Trainer (CST)
+- ValueMatch Certified Coach (VCC)
+- Agile Coaches Alliance Accredited Coach (ACA-AC)
 
 My interests include mentoring and coaching, agility, product development, software development, and individual and organizational transformation and AI/SI.
 

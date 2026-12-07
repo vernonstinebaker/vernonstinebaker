@@ -7,16 +7,25 @@
 </p>
 
 <p align="center">
-  Coach · Agilist · Builder of agent &amp; LLM infrastructure, MCP servers, and Apple-platform apps.
+  Retired coach · Agilist · Builder of agent &amp; LLM infrastructure, MCP servers, and Apple-platform apps.
 </p>
 
 ---
 
 **Local source of truth, open where it helps.**
 
-Hi. I'm Vernon Stinebaker. I'm a Professional Certified Coach (PCC), Scrum Alliance Certified Agile Coach — Certified Team Coach (CTC), and Certified Scrum Trainer (CST). My interests include mentoring and coaching, agility, product development, software development, and individual and organizational transformation.
+Hi. I'm Vernon Stinebaker. I'm retired, and spend much of my time learning and playing with AI.
 
-My WHY is to help individuals and organizations aspire to their full potential.
+Previously I've held a number of professional coaching-related certifications. Since retirement I no longer maintain them, but I list them here for nostalgia and because they've significantly influenced both my professional and personal self.
+
+I was a:
+
+- Professional Certified Coach (PCC)
+- Scrum Alliance Certified Team Coach (CTC)
+- Scrum Alliance Certified Enterprise Coach (CEC)
+- Scrum Alliance Certified Scrum Trainer (CST)
+
+My interests include mentoring and coaching, agility, product development, software development, and individual and organizational transformation and AI/SI.
 
 ### What you'll find on my portfolio
 
